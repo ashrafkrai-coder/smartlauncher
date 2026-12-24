@@ -1,4 +1,4 @@
-# Smart Launcher PWA v1.2
+# Smart Launcher PWA v1.3
 
 Launcher aplikasi peribadi dengan reka bentuk mobile-first dan ikon 3D berinspirasikan macOS. Tiada framework, build step, API key atau backend diperlukan.
 
@@ -57,3 +57,7 @@ Gantikan fail laman dengan kandungan ZIP versi ini pada repositori/hosting yang 
 - Rekod HP: https://rekod-rampasan-telefon.vercel.app/
 
 Semua dipinkan dalam Dock. Ikon demo tanpa URL diganti pada kemas kini pertama. Pautan sebenar atau ikon tersuai yang telah ditambah dikekalkan.
+
+## Ikon asal versi 1.3
+
+Kelima-lima ikon asal 192 × 192 dari manifest PWA masing-masing disalin tanpa pengubahsuaian ke folder icons/apps. Ia digunakan secara lalai bagi URL aplikasi yang sepadan, termasuk ketika offline. Dalam Urus aplikasi, pilih Gaya ikon untuk bertukar antara ikon asal, ikon 3D atau ikon upload. Pautan dan kegemaran yang telah disimpan tidak diubah.

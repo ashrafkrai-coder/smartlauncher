@@ -1,6 +1,6 @@
 /* Smart Launcher offline app shell. Only launcher assets are cached. Links
    to separate PWA apps are never intercepted or cached. */
-const VERSION = 'v1.2.0';
+const VERSION = 'v1.3.0';
 const PREFIX = 'smart-launcher-' + self.registration.scope.replace(/[^a-z0-9]/gi,'_') + '-';
 const CACHE = PREFIX + VERSION;
 const ROOT = new URL('./', self.registration.scope);
@@ -8,7 +8,9 @@ const ASSETS = [
   './', './index.html', './app.js', './icons.js', './install.js', './dock-touch.js', './defaults.js',
   './manifest.webmanifest', './icons/favicon.svg',
   './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png',
-  './icons/apple-touch-icon.png'
+  './icons/apple-touch-icon.png',
+  './icons/apps/mytugas.png','./icons/apps/mydisiplin.png','./icons/apps/aduan-buli.png',
+  './icons/apps/hadir-lewat.png','./icons/apps/rekod-hp.png'
 ].map(p => new URL(p, ROOT).href);
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
