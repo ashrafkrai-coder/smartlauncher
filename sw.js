@@ -1,11 +1,11 @@
 /* Smart Launcher offline app shell. Only launcher assets are cached. Links
    to separate PWA apps are never intercepted or cached. */
-const VERSION = 'v1.0.1';
+const VERSION = 'v1.1.0';
 const PREFIX = 'smart-launcher-' + self.registration.scope.replace(/[^a-z0-9]/gi,'_') + '-';
 const CACHE = PREFIX + VERSION;
 const ROOT = new URL('./', self.registration.scope);
 const ASSETS = [
-  './', './index.html', './app.js', './icons.js', './install.js',
+  './', './index.html', './app.js', './icons.js', './install.js', './dock-touch.js',
   './manifest.webmanifest', './icons/favicon.svg',
   './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png',
   './icons/apple-touch-icon.png'

@@ -1,4 +1,4 @@
-# Smart Launcher PWA v1.0
+# Smart Launcher PWA v1.1
 
 Launcher aplikasi peribadi dengan reka bentuk mobile-first dan ikon 3D berinspirasikan macOS. Tiada framework, build step, API key atau backend diperlukan.
 
@@ -7,6 +7,7 @@ Launcher aplikasi peribadi dengan reka bentuk mobile-first dan ikon 3D berinspir
 - index.html: paparan utama dan CSS responsif
 - app.js: pengurusan aplikasi, URL, ikon, kegemaran, carian dan tema
 - icons.js: set ikon vektor 3D
+- dock-touch.js: animasi Dock pada sentuhan telefon dan perlindungan daripada klik selepas leretan
 - install.js: logik butang Install dan pendaftaran service worker
 - manifest.webmanifest: metadata pemasangan
 - sw.js: cache aplikasi untuk akses luar talian
@@ -35,8 +36,13 @@ Boleh juga deploy ke GitHub Pages atau mana-mana hosting statik HTTPS yang menyo
 - Klik ikon contoh, pilih Tetapkan URL dan masukkan URL PWA sebenar.
 - Tekan + Aplikasi untuk tambah aplikasi, kategori, warna, dan ikon.
 - Pilihan ikon sendiri menerima PNG, JPG atau WebP. Imej dikecilkan kepada 192 × 192 untuk mengurangkan storan.
+- Pada desktop, ikon Dock membesar apabila kursor melintas. Pada telefon, tekan ikon: ikon timbul (1.15×) dan ikon bersebelahan membesar sedikit (1.06×). Tap biasa membuka aplikasi apabila jari dilepaskan; leret mendatar pada Dock untuk menyemak ikon lain tanpa membuka aplikasi. Jika tetapan peranti meminta pengurangan gerakan, animasi dimatikan.
 - Tandakan kegemaran untuk memasukkannya ke Dock. Mod Urus membolehkan edit/padam.
 - Semua tetapan disimpan dalam localStorage pelayar/peranti. Tiada penyegerakan awan atau akaun diperlukan. Jangan padam data laman jika mahu mengekalkan pautan dan ikon. URL aplikasi luar masih perlu capaian internet atau sokongan offline oleh aplikasi itu sendiri.
 - Untuk keluaran baharu, naikkan VERSION dalam sw.js supaya cache lama dikemas kini.
 
 Rujukan pemasangan: https://developer.mozilla.org/en-US/docs/Web/API/Window/beforeinstallprompt_event dan https://web.dev/learn/pwa/installation-prompt
+
+## Kemas kini daripada v1.0
+
+Gantikan fail laman dengan kandungan ZIP versi ini pada repositori/hosting yang sama. Deploy semula. Manifest ID dan localStorage tidak berubah, jadi pautan, ikon dan tema sedia ada kekal pada domain/pelayar yang sama. Service worker menggunakan cache v1.1.0; tutup dan buka semula aplikasi jika masih menunjukkan versi lama.
