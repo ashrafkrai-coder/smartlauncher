@@ -1,10 +1,11 @@
-# Smart Launcher PWA v1.1
+# Smart Launcher PWA v1.2
 
 Launcher aplikasi peribadi dengan reka bentuk mobile-first dan ikon 3D berinspirasikan macOS. Tiada framework, build step, API key atau backend diperlukan.
 
 ## Kandungan ZIP
 
 - index.html: paparan utama dan CSS responsif
+- defaults.js: lima aplikasi sekolah siap tetapan URL dan migrasi ikon contoh lama
 - app.js: pengurusan aplikasi, URL, ikon, kegemaran, carian dan tema
 - icons.js: set ikon vektor 3D
 - dock-touch.js: animasi Dock pada sentuhan telefon dan perlindungan daripada klik selepas leretan
@@ -46,3 +47,13 @@ Rujukan pemasangan: https://developer.mozilla.org/en-US/docs/Web/API/Window/befo
 ## Kemas kini daripada v1.0
 
 Gantikan fail laman dengan kandungan ZIP versi ini pada repositori/hosting yang sama. Deploy semula. Manifest ID dan localStorage tidak berubah, jadi pautan, ikon dan tema sedia ada kekal pada domain/pelayar yang sama. Service worker menggunakan cache v1.1.0; tutup dan buka semula aplikasi jika masih menunjukkan versi lama.
+
+## Aplikasi lalai versi 1.2
+
+- MyTugas: https://mytugas-sigma.vercel.app/index.html
+- Mydisiplin: https://my-disiplin.vercel.app/login.html
+- Aduan Buli: https://aduan-disiplin-buli.vercel.app/
+- Hadir Lewat: https://lewathadir.vercel.app/
+- Rekod HP: https://rekod-rampasan-telefon.vercel.app/
+
+Semua dipinkan dalam Dock. Ikon demo tanpa URL diganti pada kemas kini pertama. Pautan sebenar atau ikon tersuai yang telah ditambah dikekalkan.
