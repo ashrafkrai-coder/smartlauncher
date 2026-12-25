@@ -1,6 +1,6 @@
 /* Smart Launcher offline app shell. Only launcher assets are cached. Links
    to separate PWA apps are never intercepted or cached. */
-const VERSION = 'v1.4.1';
+const VERSION = 'v1.5.0';
 const PREFIX = 'smart-launcher-' + self.registration.scope.replace(/[^a-z0-9]/gi,'_') + '-';
 const CACHE = PREFIX + VERSION;
 const ROOT = new URL('./', self.registration.scope);
